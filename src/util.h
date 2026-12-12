@@ -33,6 +33,8 @@
 
 #include <boost/signals2/signal.hpp>
 #include <boost/bind/bind.hpp>
+#include <boost/thread/condition_variable.hpp> // for boost::thread_interrupted
+
 using boost::placeholders::_1;
 using boost::placeholders::_2;
 using boost::placeholders::_3;
@@ -42,7 +44,6 @@ using boost::placeholders::_6;
 using boost::placeholders::_7;
 using boost::placeholders::_8;
 using boost::placeholders::_9;
-#include <boost/thread/condition_variable.hpp> // for boost::thread_interrupted
 
 // Application startup time (used for uptime calculation)
 int64_t GetStartupTime();
